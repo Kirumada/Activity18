@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Accessing Values with HTML DOM</title>
+</head>
+<body>
+  <h2>Accessing Values with HTML DOM</h2>
+
+  <p id="info"></p>
+
+  <script>
+    // Object and Array
+    const student = { name: "Ravi", age: 14, grade: "8th" };
+    const subjects = ["Math", "Science", "English", "History"];
+
+    // Accessing using DOM
+    document.getElementById("info").innerHTML =
+      `Name: ${student.name}<br>Age: ${student.age}<br>Grade: ${student.grade}<br>` +
+      `Subjects: ${subjects.join(", ")}<br><br>` +
+      `Last Subject (using pop): ${subjects.pop()}`;
+  </script>
+</body>
+</html>
